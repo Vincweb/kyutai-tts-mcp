@@ -83,6 +83,9 @@ wiring in one step:
 /plugin install kyutai-tts@vincweb-tools
 ```
 
+The same marketplace also lists the companion plugin, so
+`/plugin install voxtral@vincweb-tools` adds it with no second marketplace.
+
 Restart Claude Code. On first use, `uvx` pulls `kyutai-tts-mcp` from
 [PyPI](https://pypi.org/project/kyutai-tts-mcp/) (a few seconds) and the
 model downloads from Hugging Face (~115 MB, once per language). Subsequent
@@ -280,6 +283,8 @@ If installed as a plugin:
 /plugin uninstall kyutai-tts@vincweb-tools
 /plugin marketplace remove vincweb-tools
 ```
+
+Skip the second line if you still use `voxtral`: both plugins come from that marketplace.
 
 If installed standalone:
 ```bash

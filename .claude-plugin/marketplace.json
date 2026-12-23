@@ -10,6 +10,15 @@
       "source": "./plugin",
       "description": "Local-only voice for Claude Code via Kyutai Pocket TTS on ONNX Runtime (French + English, no PyTorch).",
       "version": "0.9.0"
+    },
+    {
+      "name": "voxtral",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Vincweb/voxtral-mcp.git",
+        "path": "plugin"
+      },
+      "description": "Local voice for Claude Code via Mistral Voxtral 4B (MLX 4-bit, Apple Silicon)."
     }
   ]
 }
